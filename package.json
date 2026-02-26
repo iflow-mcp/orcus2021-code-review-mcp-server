@@ -1,5 +1,5 @@
 {
-  "name": "code-review-mcp-server",
+  "name": "@iflow-mcp/orcus2021-code-review-mcp-server",
   "author": "Orcus",
   "version": "1.5.1",
   "description": "MCP Server with Code Review",
@@ -31,7 +31,7 @@
     "PR review"
   ],
   "bin": {
-    "code-review-mcp-server": "./dist/index.js"
+    "iflow-mcp-orcus2021-code-review-mcp-server": "./dist/index.js"
   },
   "files": [
     "dist",
